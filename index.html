@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVES Solutions | CANARY</title>
+<meta name="description" content="CANARY finds near misses at intersections in ordinary traffic video, so cities can fix them before they become crashes. The first project from AVES Solutions.">
+<meta name="theme-color" content="#04060b">
+<meta property="og:title" content="AVES Solutions | CANARY"><meta property="og:description" content="CANARY finds near misses at intersections in ordinary traffic video, so cities can fix them before they become crashes. The first project from AVES Solutions."><meta property="og:type" content="website"><meta property="og:image" content="assets/img/hero.webp">
+<link rel="icon" href="assets/logo/aves-app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo/aves-app-icon.png">
+<link rel="preload" href="assets/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var m=localStorage.motion}catch(e){}if(m?m=='off':matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='still'</script>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a href="index.html" aria-label="AVES Solutions home"><img src="assets/logo/aves-solutions-logo-dark-background.svg" alt="AVES Solutions, LLC" width="129" height="50"></a><nav aria-label="Main"><a href="index.html" aria-current=page>CANARY</a><a href="about.html">About us</a><a href="contact.html">Contact</a></nav></header>
+<main id="main">
+<section class="hero" aria-label="CANARY">
+<img src="assets/img/hero.webp" alt="">
+<video data-src="assets/video/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="card"><h1>CANARY</h1><p>Catching near misses at intersections<br>before they become crashes.</p>
+<div class="acts"><a class="btn pri" id="playhero" href="https://www.youtube.com/watch?v=QDHVI4TXlo0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19L21.5 12z"/></svg>Play the film</a><a class="btn" href="#results">See the results</a></div></div>
+<div class="lower"><p><b>The first project from AVES Solutions</b>One day of real traffic in Virginia Beach, traced by CANARY</p><button class="motion" type="button">Pause motion</button></div>
+</section>
+
+<section class="wrap sec state">
+<p class="big rv">In 2024, 39,254 people died on American roads.</p>
+<p class="big dim rv">Cities count the crashes. Most of the almosts go unrecorded.</p>
+<p class="note rv">Deaths: <a href="https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813791">NHTSA, 2024</a>. About a quarter of U.S. traffic deaths and half of traffic injuries happen at intersections, according to the <a href="https://highways.dot.gov/safety/intersection-safety/about">Federal Highway Administration</a>.</p>
+</section>
+
+<section class="film" id="film" aria-label="The film">
+<div class="screen"><img src="assets/img/ride.webp" alt="Bradley riding a bike along a multi-lane road, looking back at traffic" loading="lazy">
+<div class="title"><h2>The Almosts</h2><p>The CANARY film. 3 minutes 4 seconds.</p></div>
+<a class="play" href="https://www.youtube.com/watch?v=QDHVI4TXlo0" aria-label="Play The Almosts"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19L21.5 12z"/></svg></span></a></div>
+<div class="wrap credits"><span>A project by Bradley Song (editor), Joseph Wu and Brandy Nguyen</span><a href="https://www.youtube.com/watch?v=QDHVI4TXlo0">Watch on YouTube</a></div>
+</section>
+
+<section class="wrap sec">
+<div class="two">
+<div class="rv"><h2>Safety, measured in seconds.</h2>
+<p class="lead">One car leaves a spot. Another arrives. The time between them is the gap, and CANARY measures it for <b>every left turn it follows</b>. Under 3 seconds counts as a near miss.</p>
+<div class="read"><div><output id="gs" for="gap">0.5 s</output>gap</div><div><output id="gp" for="gap">17</output>points out of 100</div></div>
+<label for="gap" class="note">Change the gap</label>
+<input type="range" id="gap" min="0" max="3" step="0.1" value="0.5"><div class="ends"><span>0 s, paths overlap</span><span>3 s, clear</span></div></div>
+<div class="demo rv"><svg viewBox="0 0 640 480" role="img" aria-label="Diagram of a left-turning car crossing the path of an oncoming car" style="overflow:hidden">
+<path fill="#0b111b" d="M0 0h640v480H0z"/><path fill="#171f2c" d="M260 0h120v180h260v120H380v180H260V300H0V180h260z"/>
+<path stroke="#3b485e" stroke-width="2" stroke-dasharray="16 14" d="M320 0v164M320 316v164M0 240h244M396 240h244"/><path stroke="#8d9bb0" stroke-width="5" d="M264 170h52M324 310h52M250 244v52M390 184v52"/>
+<path id="ta" d="M290-60V540" fill="none" stroke="#4da3ff" stroke-width="7" stroke-linecap="round" opacity=".75"/><path id="tb" d="M350 560V300Q350 200 240 200H-60" fill="none" stroke="#ffc21a" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+<path id="pa" d="M290-60V540" fill="none"/><path id="pb" d="M350 560V300Q350 200 240 200H-60" fill="none"/>
+<circle cx="290" cy="207" r="24" fill="none" stroke="#fff" stroke-width="3"/>
+<g id="ca"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#4da3ff"/><rect x="2" y="-9" width="11" height="18" rx="3" fill="#0a1d3d"/></g><g id="cb"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#ffc21a"/><rect x="2" y="-9" width="11" height="18" rx="3" fill="#3d2c00"/></g></svg></div>
+</div>
+<div style="margin-top:clamp(90px,11vw,170px)">
+<video class="wide rv" data-src="assets/video/detect.mp4" poster="assets/img/detect.webp" muted loop playsinline preload="none" aria-label="Traffic video with boxes around each vehicle. A 0.50 second gap is marked where two paths cross."></video>
+<ol class="steps">
+<li class="rv"><h3>Find</h3><p>A detector we trained on pictures we labeled by hand finds every vehicle, five times a second.</p></li>
+<li class="rv"><h3>Follow</h3><p>A tracker links those sightings into one path for each road user.</p></li>
+<li class="rv"><h3>Map</h3><p>Pixels in the picture become meters on the road.</p></li>
+<li class="rv"><h3>Time</h3><p>Where two paths cross, CANARY measures the seconds between them.</p></li>
+<li class="rv"><h3>Score</h3><p>Each left turn earns 0 to 100. An engineer reviews what gets flagged.</p></li>
+</ol></div>
+</section>
+
+<section class="week" id="results">
+<video data-src="assets/video/heat.mp4" poster="assets/img/heat.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="wrap sec">
+<h2 class="rv">One intersection.<br>One week.</h2>
+<p class="lead rv">In December 2026 the City of Virginia Beach gave us <b>168 hours of video</b> from Lynnhaven Parkway and South Rosemont Road. CANARY's detector got through it in 9 hours, overnight, on a home gaming PC.</p>
+<dl class="nums">
+<div class="rv"><dt>vehicles counted</dt><dd>239,000</dd></div>
+<div class="rv"><dt>left turns followed from start to finish</dt><dd>26,739</dd></div>
+<div class="rv"><dt>close left-turn crossings, with a gap under 3 seconds</dt><dd>1,925</dd></div>
+<div class="rv"><dt>of those turned in front of oncoming traffic</dt><dd>162</dd></div>
+</dl>
+<p class="note rv" style="margin-top:32px">Of the 26,739 turns followed from start to finish, <b>5.9% had a near miss</b>. The 1,925 also counts turns CANARY could follow only part of the way.</p>
+
+<figure class="chart"><h3>Every close crossing, all week</h3><p class="sub">Each dot is one left turn that crossed another vehicle's path. Lower means closer. Touch or hover over a dot to read it.</p>
+<div class="key"><span><i></i>Turned just behind a passing car</span><span class="o"><i></i>Turned in front of oncoming traffic</span></div>
+<canvas id="dots" role="img" aria-label="Scatter plot of 1,925 close crossings from December 4 to 11, by time and gap in seconds"></canvas><div class="tip" role="status"></div>
+<p class="note">Gap in seconds, December 4 to 11, 2026. At 0 s two paths overlapped in the measurement, which doesn't mean a collision.</p></figure>
+
+<figure class="chart" id="hours"><h3>The riskiest hour wasn't rush hour.</h3><p class="sub">Traffic builds until late afternoon. The share of left turns with a near miss peaks at 10 in the morning, which a traffic count alone would never show.</p>
+<div class="pair"><div><h4>Vehicles an hour, average weekday</h4><div class="bars" id="vol"></div><div class="axis"><span>12 am</span><span>6 am</span><span>12 pm</span><span>6 pm</span><span>11 pm</span></div></div>
+<div><h4>Left turns with a near miss</h4><div class="bars" id="shr"></div><div class="axis"><span>12 am</span><span>6 am</span><span>12 pm</span><span>6 pm</span><span>11 pm</span></div></div></div><div class="tip" role="status"></div>
+<details><summary>See the hourly numbers</summary><div class="tw"><table><thead><tr><th>Hour</th><th>Vehicles, average weekday</th><th>Left turns followed, all week</th><th>With a near miss</th></tr></thead><tbody id="htab"></tbody></table></div></details></figure>
+
+<div class="trust rv"><h3>We checked it by hand.</h3><div><div class="tw"><table><thead><tr><th>Four-minute count</th><th>By hand</th><th>CANARY</th></tr></thead><tbody><tr><td>First</td><td>86</td><td>88</td></tr><tr><td>Second</td><td>64</td><td>63</td></tr><tr><td>Third</td><td>25</td><td>26</td></tr><tr><td>Fourth, far-left road</td><td>45</td><td>37</td></tr></tbody></table></div>
+<p class="note" style="margin-top:24px">CANARY also flagged 81 close passes with people walking or biking. We checked each one by eye, and <b>23 were real</b>. These are early results from one intersection. They count near misses, not crashes, and gap times haven't all been checked by hand.</p></div></div>
+</div></section>
+
+<section class="scrub" aria-label="The CANARY camera concept">
+<div class="stick"><div class="wrap head" style="width:100%"><h2>Next, a camera<br>small towns can afford.</h2></div>
+<div class="stage"><canvas width="1280" height="546" role="img" aria-label="Concept render of a yellow and white CANARY camera that opens to show its parts"></canvas>
+<div class="lab" style="left:22.6%;top:79%"><b>Stream</b>120° wide camera</div><div class="lab" style="left:30.5%;top:22%"><b>Analyze</b>Raspberry Pi 5 and AI chip</div><div class="lab" style="left:51.4%;top:75%"><b>Record</b>256 GB on board</div></div>
+<div></div>
+<div class="wrap beats" style="width:100%"><div style="position:relative;min-height:112px"><p>Our software already runs on video a city has. The camera is for towns that have none.</p><p>A wide lens, a small computer and an AI chip, so footage is analyzed <b>on the pole</b>.</p><p><b>$355 to $390 in planned parts.</b> A portable traffic-study unit costs about $6,795.<small>Concept render. The camera hasn't been built yet.</small></p></div></div></div>
+</section>
+
+<section class="nation"><video data-src="assets/video/nation.mp4" data-once="1" poster="assets/img/nation.webp" muted playsinline preload="none" aria-hidden="true"></video>
+<div class="wrap"><h2 class="rv">One intersection down.<br>About 300,000 to go.</h2><p class="lead rv">That's roughly how many traffic signals there are in the United States. We'd like to bring what we learned at one of them to the rest.</p><p class="note rv" style="margin-top:20px">Signal count: 2018 estimate from the national Traffic Signal Benchmarking report. The points of light are an illustration, not real signal locations.</p></div>
+</section>
+
+<section class="wrap sec"><h2 class="rv">Nothing hidden.</h2><p class="lead rv">CANARY's code is public under the MIT License. A city can run it on its own PC and read every formula behind every number.</p>
+<div class="facts"><div class="rv"><h3>No faces, no plates</h3><p>CANARY doesn't recognize faces or read license plates. It keeps safety measurements.</p></div><div class="rv"><h3>No blame</h3><p>A near miss is a warning about an intersection. It isn't a mark against a driver.</p></div><div class="rv"><h3>People decide</h3><p>CANARY hands an engineer a short list to review. What to fix is the city's call.</p></div></div>
+<div class="acts rv"><a class="btn pri" href="https://github.com/BRABcraft/canary">Read the source code</a><a class="btn" href="contact.html">Talk to us about your city</a></div>
+</section>
+
+<section class="moon" id="moon" aria-label="Planned project"><div class="plate"><img src="assets/img/moon.webp" alt="Illustration of light trails following a marked route across the Moon, with Earth in the sky" loading="lazy"><canvas id="moonroute" aria-hidden="true"></canvas></div>
+<div class="wrap"><h2 class="rv">After roads, the Moon.</h2><p class="lead rv">Our next planned project is transportation on the Moon: how people and cargo could get around safely where there are no roads yet. It's in early planning, and we'll share more as it takes shape.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="row"><img src="assets/logo/aves-solutions-logo-dark-background.svg" alt="AVES Solutions, LLC" width="202" height="78">
+<ul><li><a href="index.html">CANARY</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/BRABcraft/canary">Source code</a></li><li><a href="https://www.youtube.com/@AVES-Solutions-LLC">YouTube</a></li></ul></div>
+<p class="note">Virginia Beach, Virginia. CANARY is an independent student project. Cities and agencies named on this site don't endorse it. <button class="motion" type="button">Pause motion</button></p></div></footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
